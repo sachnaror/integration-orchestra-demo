@@ -1,0 +1,198 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Jitterbit Interview Demo</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Sora:wght@400;600;700;800&family=IBM+Plex+Mono:wght@400;600&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="/static/styles.css" />
+  </head>
+  <body>
+    <div class="bg-orb bg-orb-a"></div>
+    <div class="bg-orb bg-orb-b"></div>
+
+    <main class="container">
+      <section class="hero card">
+        <p class="badge">Interview Demo</p>
+        <h1>Jitterbit in Simple Words</h1>
+        <p class="lead" id="oneLiner">Loading one-liner...</p>
+        <p class="subtle">
+          Think of Jitterbit as a smart middle layer that helps apps talk to each other,
+          automates work, and turns integrations into secure APIs.
+        </p>
+      </section>
+
+      <section class="tabs card">
+        <button class="tab-btn active" data-tab="overviewPanel">Overview</button>
+        <button class="tab-btn" data-tab="apiManagerPanel">Mock API Manager Dashboard</button>
+      </section>
+
+      <section id="overviewPanel" class="tab-panel active">
+        <section class="grid two-col">
+          <article class="card">
+            <h2>How It Works (Technical)</h2>
+            <ol>
+              <li><strong>Integration Layer:</strong> Connects CRM, ERP, DB, SaaS, and legacy systems.</li>
+              <li><strong>Transformation:</strong> Maps and cleans data between source and target.</li>
+              <li><strong>API Layer:</strong> Publishes integrations as managed APIs with security.</li>
+              <li><strong>Automation Layer:</strong> Triggers real-time or scheduled workflows.</li>
+              <li><strong>AI Layer:</strong> Assists with API creation and workflow acceleration.</li>
+            </ol>
+            <p class="code" id="techFlow">System A -> Jitterbit -> Transform -> API -> System B</p>
+          </article>
+
+          <article class="card">
+            <h2>Restaurant Analogy</h2>
+            <ul>
+              <li><strong>Customer</strong> = CRM / source system</li>
+              <li><strong>Waiter</strong> = Jitterbit integration layer</li>
+              <li><strong>Kitchen</strong> = ERP / backend system</li>
+              <li><strong>Manager</strong> = API Manager + governance</li>
+            </ul>
+            <div class="analogy-flow" id="analogyFlow">
+              <span class="chip">Order placed</span>
+              <span class="arrow">-></span>
+              <span class="chip">Waiter routes order</span>
+              <span class="arrow">-></span>
+              <span class="chip">Kitchen prepares</span>
+              <span class="arrow">-></span>
+              <span class="chip">Meal delivered</span>
+            </div>
+          </article>
+        </section>
+
+        <section class="card">
+          <h2>Core Products</h2>
+          <div class="product-grid">
+            <article>
+              <h3>iPaaS</h3>
+              <p>Build, run, and monitor integrations across cloud and on-prem systems.</p>
+            </article>
+            <article>
+              <h3>API Manager</h3>
+              <p>Create, secure, publish, and monitor APIs across the full lifecycle.</p>
+            </article>
+            <article>
+              <h3>App Builder</h3>
+              <p>Create internal apps quickly using integrated data and workflows.</p>
+            </article>
+            <article>
+              <h3>EDI</h3>
+              <p>Exchange B2B documents reliably with trading partners and ERPs.</p>
+            </article>
+            <article>
+              <h3>Message Queue</h3>
+              <p>Handle asynchronous workloads and guarantee reliable delivery.</p>
+            </article>
+            <article>
+              <h3>Jitterbit AI</h3>
+              <p>Use AI assistants/agents for faster implementation and operations.</p>
+            </article>
+          </div>
+        </section>
+
+        <section class="grid two-col">
+          <article class="card">
+            <h2>Interactive Use Case Demo</h2>
+            <p class="subtle">Example: Shopify to ERP to Shipping workflow</p>
+            <div class="sim-grid" id="simGrid">
+              <div class="sim-step" data-step="0">1. Shopify receives order</div>
+              <div class="sim-step" data-step="1">2. Jitterbit maps order data</div>
+              <div class="sim-step" data-step="2">3. ERP updates inventory</div>
+              <div class="sim-step" data-step="3">4. Shipping system gets dispatch request</div>
+              <div class="sim-step" data-step="4">5. Customer receives status update</div>
+            </div>
+            <button id="runDemoBtn">Run Demo Flow</button>
+          </article>
+
+          <article class="card">
+            <h2>What to Say in Interview</h2>
+            <p class="quote" id="killerLine">
+              Jitterbit sits in the middle and orchestrates communication between systems like a
+              smart middleware with automation and API exposure.
+            </p>
+            <h3>Your FDE Role Mapping</h3>
+            <ul>
+              <li>Understand source and target workflows.</li>
+              <li>Design integration mappings and API contracts.</li>
+              <li>Build and deploy reusable integrations.</li>
+              <li>Monitor, debug, and optimize runtime behavior.</li>
+            </ul>
+          </article>
+        </section>
+      </section>
+
+      <section id="apiManagerPanel" class="tab-panel">
+        <section class="card">
+          <h2>Mock API Manager Dashboard</h2>
+          <p class="subtle">
+            Demo storyline: create API from integration, apply security policy, then monitor usage and health.
+          </p>
+          <div class="kpi-grid">
+            <article class="kpi-card">
+              <p>Published APIs</p>
+              <h3 id="kpiApis">12</h3>
+            </article>
+            <article class="kpi-card">
+              <p>Auth Success</p>
+              <h3 id="kpiAuth">98.7%</h3>
+            </article>
+            <article class="kpi-card">
+              <p>P95 Latency</p>
+              <h3 id="kpiLatency">146 ms</h3>
+            </article>
+            <article class="kpi-card">
+              <p>Error Rate</p>
+              <h3 id="kpiErrors">0.21%</h3>
+            </article>
+          </div>
+        </section>
+
+        <section class="grid two-col">
+          <article class="card">
+            <h2>Lifecycle Pipeline</h2>
+            <div class="lifecycle-grid">
+              <div class="stage" id="stageCreate">
+                <h3>Create</h3>
+                <p>Generate API from integration and publish to gateway.</p>
+              </div>
+              <div class="stage" id="stageSecure">
+                <h3>Secure</h3>
+                <p>Apply OAuth2/API key policy, rate limits, and access scopes.</p>
+              </div>
+              <div class="stage" id="stageMonitor">
+                <h3>Monitor</h3>
+                <p>Track traffic, latency, failed auth, and policy violations.</p>
+              </div>
+            </div>
+            <div class="control-row">
+              <select id="securityMode">
+                <option>OAuth 2.0 + Rate Limit</option>
+                <option>API Key + IP Allowlist</option>
+                <option>JWT + Scope Validation</option>
+              </select>
+              <button id="runApiLifecycleBtn">Run Lifecycle Demo</button>
+            </div>
+          </article>
+
+          <article class="card">
+            <h2>Live Monitor Feed</h2>
+            <div class="code">POST /erp-sync/order-to-cash v1</div>
+            <ul class="log-list" id="monitorLog">
+              <li><span>09:41:02</span><span>Gateway initialized for API publish</span></li>
+              <li><span>09:41:03</span><span>Policy check ready: OAuth2 + Burst 100/min</span></li>
+              <li><span>09:41:04</span><span>Awaiting lifecycle simulation...</span></li>
+            </ul>
+          </article>
+        </section>
+      </section>
+    </main>
+
+    <script src="/static/app.js"></script>
+  </body>
+</html>
